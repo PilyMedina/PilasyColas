@@ -1,0 +1,14 @@
+C:\Users\Pilar Medina\Desktop\pilas_colas\pil_col\bin\Debug\net9.0\pil_col.exe
+C:\Users\Pilar Medina\Desktop\pilas_colas\pil_col\bin\Debug\net9.0\pil_col.deps.json
+C:\Users\Pilar Medina\Desktop\pilas_colas\pil_col\bin\Debug\net9.0\pil_col.runtimeconfig.json
+C:\Users\Pilar Medina\Desktop\pilas_colas\pil_col\bin\Debug\net9.0\pil_col.dll
+C:\Users\Pilar Medina\Desktop\pilas_colas\pil_col\bin\Debug\net9.0\pil_col.pdb
+C:\Users\Pilar Medina\Desktop\pilas_colas\pil_col\obj\Debug\net9.0\pil_col.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pilar Medina\Desktop\pilas_colas\pil_col\obj\Debug\net9.0\pil_col.AssemblyInfoInputs.cache
+C:\Users\Pilar Medina\Desktop\pilas_colas\pil_col\obj\Debug\net9.0\pil_col.AssemblyInfo.cs
+C:\Users\Pilar Medina\Desktop\pilas_colas\pil_col\obj\Debug\net9.0\pil_col.csproj.CoreCompileInputs.cache
+C:\Users\Pilar Medina\Desktop\pilas_colas\pil_col\obj\Debug\net9.0\pil_col.dll
+C:\Users\Pilar Medina\Desktop\pilas_colas\pil_col\obj\Debug\net9.0\refint\pil_col.dll
+C:\Users\Pilar Medina\Desktop\pilas_colas\pil_col\obj\Debug\net9.0\pil_col.pdb
+C:\Users\Pilar Medina\Desktop\pilas_colas\pil_col\obj\Debug\net9.0\pil_col.genruntimeconfig.cache
+C:\Users\Pilar Medina\Desktop\pilas_colas\pil_col\obj\Debug\net9.0\ref\pil_col.dll
